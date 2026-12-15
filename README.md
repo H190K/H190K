@@ -24,7 +24,6 @@ database:   [SQLite, D1, MySQL, MongoDB, Supabase]
 orm:        [Drizzle ORM]
 cloud:      [Cloudflare, Vercel, Railway]
 edge:       [Workers, Pages, R2, Durable Objects]
-ai:         [Ollama, Soniox, LLM APIs]
 commerce:   [Shopify, Payment APIs]
 design:     [Figma, UI/UX]
 tooling:    [Git, GitHub, Wrangler, CI/CD]
@@ -39,6 +38,25 @@ tooling:    [Git, GitHub, Wrangler, CI/CD]
 - 🤖 AI integrations & automation
 - 📱 Mobile & cross-platform applications
 - 🛒 E-commerce & payment integrations
+
+### `$ cat ai-engineering.yml`
+
+```yaml
+llm_integration:  [OpenAI, Anthropic, Google, OpenRouter]
+inference:        [Cloud, Local, Hybrid]
+speech:           [Transcription, Diarization, Translation]
+agentic_systems:  [MCP, AI Agents, Tool Calling]
+automation:       [Intelligent Workflows, Data Processing]
+```
+
+### `$ ./run-agent.sh`
+
+```text
+✓ Context loaded
+✓ Tools connected
+✓ Task delegated
+! Agent decided to refactor the entire codebase.
+```
 
 ### `$ ./ship-it.sh`
 
